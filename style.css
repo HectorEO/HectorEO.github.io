@@ -4,18 +4,18 @@ body {
     margin: auto;
     line-height: 1.6;
     background-color: #EEE9DF; 
-    color: #C9C1B1; /* light text */
+    color: #EEE9DF; /* light text */
 }
 h1 {
-    color: #1B2632;
+    color: #C9C1B1;
     line-height: 3;
 }
 h2 {
-    color: #A35139;
+    color: #EEE9DF;
     line-height: 2.75;
 }
 h3 {
-    color:#FFB162;
+    color:#EEE9DF;
     line-height: 2.5;
 }
 a:hover {
