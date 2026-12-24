@@ -3,7 +3,7 @@ body {
     max-width: 800px;
     margin: auto;
     line-height: 1.6;
-    background-color: #2C3B4D; 
+    background-color: #EEE9DF; 
     color: #C9C1B1; /* light text */
 }
 h1 {
@@ -27,7 +27,7 @@ a:hover {
   padding: 20px;
 }
 .card {
-  background: #EEE9DF;       /* box color */
+  background: #2C3B4D;       /* box color */
   padding: 20px;             /* space inside */
   border-radius: 12px;       /* rounded corners */
   box-shadow: 0 4px 10px rgba(0,0,0,0.3); /* shadow */
