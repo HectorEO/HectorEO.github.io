@@ -3,19 +3,19 @@ body {
     max-width: 800px;
     margin: auto;
     line-height: 1.6;
-    background-color: #EEE9DF; 
-    color: #EEE9DF; /* light text */
+    background-color: #0B0E14; 
+    color: #F0F4F8; /* light text */
 }
 h1 {
-    color: #C9C1B1;
+    color: #F0F4F8;
     line-height: 3;
 }
 h2 {
-    color: #EEE9DF;
+    color: #F0F4F8;
     line-height: 2.75;
 }
 h3 {
-    color:#EEE9DF;
+    color:#F0F4F8;
     line-height: 2.5;
 }
 a:hover {
@@ -27,10 +27,9 @@ a:hover {
   padding: 20px;
 }
 .card {
-  background: #2C3B4D;       /* box color */
+  background: #151B23;       /* box color */
   padding: 20px;             /* space inside */
-  border-radius: 12px;       /* rounded corners */
-  box-shadow: 0 4px 10px rgba(0,0,0,0.3); /* shadow */
+  border: 1px solid #262F3D; /* shadow */
 }
 
 .button {
