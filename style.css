@@ -18,9 +18,26 @@ h3 {
     color:#F0F4F8;
     line-height: 2.5;
 }
-a:hover {
-    color: #EEE9DF;
-}
+  /* Unvisited link */
+  a:link {
+    color: #3CB371;
+  }
+
+  /* Visited link */
+  a:visited {
+    color: #2E8B57;
+  }
+
+  /* Mouse over link */
+  a:hover {
+    color: #98FB98;
+  }
+
+  /* Selected/clicked link */
+  a:active {
+    color: #3CB371;
+  }
+
 .container {
   max-width: 900px;
   margin: auto;
